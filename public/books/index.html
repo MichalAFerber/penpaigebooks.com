@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#FBF5EE" />
+
+  <title>Books · Penelope Paige</title>
+  <meta name="description" content="Every Penelope Paige book: short, spicy, and completely unhinged. Buy the ebooks direct or on Amazon, and signed paperbacks of A Long Time Coming and Catch." />
+  <link rel="canonical" href="https://penpaigebooks.com/books/" />
+  <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Penelope Paige" />
+  <meta property="og:title" content="Books · Penelope Paige" />
+  <meta property="og:description" content="Short, spicy, and completely unhinged. Buy direct or on Amazon." />
+  <meta property="og:url" content="https://penpaigebooks.com/books/" />
+  <meta property="og:image" content="https://penpaigebooks.com/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@penpaigebooks" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..700&family=Josefin+Sans:wght@400;600&family=Birthstone&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/site.css" />
+
+  <script defer data-domain="penpaigebooks.com" src="https://plausible.thompsonblack.us/js/script.outbound-links.file-downloads.tagged-events.js"></script>
+
+  <style>
+    .intro { background: var(--blush); text-align: center; padding-block: clamp(3rem, 8vw, 5rem); }
+    .intro .script { font-size: clamp(2.6rem, 8vw, 4.2rem); }
+    .intro .headline { color: var(--red); font-size: clamp(3.4rem, 14vw, 7rem); }
+    .intro p:not([class]) { margin: 1.1rem auto 0; max-width: 46ch; color: var(--ink-2); font-size: 1.1rem; }
+
+    /* How to buy: one outlined frame, three ways */
+    .ways { margin-top: clamp(2rem, 5vw, 2.75rem); --cols: 3; background: var(--paper); text-align: center; }
+    .ways .label { color: var(--red); font-size: .72rem; }
+    .ways p:not([class]) { margin-top: .4rem; font-size: .95rem; color: var(--ink-2); font-style: italic; }
+    .ways > li { padding-block: 1.25rem !important; }
+
+    .shelf-wrap { padding-block: clamp(3.5rem, 8vw, 5.5rem); }
+    .books {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(3rem, 6vw, 4.5rem) clamp(1.5rem, 4vw, 3rem);
+    }
+    .book { display: flex; flex-direction: column; scroll-margin-top: 1rem; }
+    .book .book3d { width: min(100%, 300px); margin-inline: auto; transition: transform .3s var(--ease); }
+    .book .book3d img { aspect-ratio: 5 / 8; }
+    .book:hover .book3d { transform: translateY(-5px) rotate(-1.2deg); }
+    .info { text-align: center; margin-top: 1.4rem; display: flex; flex-direction: column; align-items: center; flex: 1; }
+    .info .tag { color: var(--red); font-size: .66rem; line-height: 1.6; max-width: 32ch; }
+    .info h2 { margin-top: .4rem; font-weight: 800; font-size: clamp(1.5rem, 2.6vw, 1.9rem); line-height: 1.05; letter-spacing: -.025em; color: var(--wine); text-wrap: balance; }
+    .info .fmt { margin-top: .5rem; color: var(--ink-2); font-size: .64rem; }
+    .buy, .print { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; width: 100%; max-width: 330px; margin-top: 1rem; }
+    .buy { margin-top: 1rem; }
+    .buy .btn, .print .btn { padding-inline: .6rem; font-size: .64rem; letter-spacing: .14em; min-height: 42px; }
+    .print { margin-top: .9rem; padding-top: .9rem; border-top: 1px solid var(--hair); }
+    .print .label { grid-column: 1 / -1; font-size: .62rem; color: var(--ink-2); }
+
+    /* Roped In Ruin feature at the foot of the shelf */
+    .also { margin-top: clamp(4rem, 9vw, 6rem); background: var(--blush); }
+    .also .wrap { display: grid; grid-template-columns: 220px 1fr; gap: clamp(1.75rem, 5vw, 3.5rem); align-items: center; padding-block: clamp(2.5rem, 6vw, 3.5rem); }
+    .also .book3d { transform: rotate(-3deg); }
+    .also .headline { color: var(--wine); font-size: clamp(2.1rem, 5vw, 3rem); }
+    .also .label.red { color: var(--red); margin-top: .7rem; }
+    .also p:not([class]) { margin-top: .8rem; max-width: 48ch; color: var(--ink-2); }
+    .also .ctas { margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: .6rem; }
+
+    @media (min-width: 961px) { .book:last-child:nth-child(3n+1) { grid-column: 2; } }
+    @media (max-width: 960px) { .books { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 620px) {
+      .books { grid-template-columns: 1fr; }
+      .book .book3d { width: min(62%, 240px); }
+      .also .wrap { grid-template-columns: 1fr; text-align: center; }
+      .also .book3d { width: min(52%, 200px); margin-inline: auto; }
+      .also p:not([class]) { margin-inline: auto; }
+      .also .ctas { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.1 1.4C1.3 2.6.9 3.3.6 4.1.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.2.6 2.9.3.8.7 1.5 1.4 2.1.7.7 1.3 1.1 2.1 1.4.8.3 1.6.5 2.9.6 1.2 0 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.3 2.9-.6.8-.3 1.5-.7 2.1-1.4.7-.7 1.1-1.3 1.4-2.1.3-.8.5-1.6.6-2.9 0-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.2-.6-2.9-.3-.8-.7-1.5-1.4-2.1C21.4 1.3 20.7.9 19.9.6 19.1.3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="announce label"><a href="https://a.co/d/0gMCRXif" target="_blank" rel="noopener">Buckle Up, Buttercup<span class="wide"> · out April 23, 2027</span> · pre-order now</a></div>
+
+  <header class="mast">
+    <div class="wrap mast-row">
+      <a class="btn btn-red btn-sm" href="/#newsletter">Join the newsletter</a>
+      <a class="logo" href="/"><img src="/img/wordmark.webp" alt="Penelope Paige — home" width="1200" height="218" /></a>
+      <ul class="soc" aria-label="Penelope Paige on social media">
+        <li><a href="https://instagram.com/penpaigebooks" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig" /></svg></a></li>
+        <li><a href="https://www.facebook.com/penelopepaigebooks" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb" /></svg></a></li>
+        <li><a href="https://x.com/penpaigebooks" target="_blank" rel="noopener" aria-label="X"><svg aria-hidden="true"><use href="#i-x" /></svg></a></li>
+      </ul>
+    </div>
+  </header>
+
+  <nav class="navband" aria-label="Site">
+    <ul class="label">
+      <li><a href="/">Home</a></li>
+      <li><a href="/books/" aria-current="page">Books</a></li>
+      <li><a href="/roped-in-ruin/">Roped In Ruin</a></li>
+      <li><a href="/#newsletter">Newsletter</a></li>
+      <li><a href="/#follow">Follow</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+
+    <section class="intro">
+      <div class="wrap">
+        <div class="stack">
+          <p class="script">short, spicy &amp; completely unhinged</p>
+          <h1 class="headline">the books</h1>
+        </div>
+        <p>Buy the ebooks straight from me, or grab them wherever you already read.</p>
+        <ul class="frame-row ways">
+          <li><p class="label">Ebooks direct</p><p>Instant download, from my store</p></li>
+          <li><p class="label">Signed paperbacks</p><p>Ships within the US</p></li>
+          <li><p class="label">Amazon</p><p>Ebooks, and paperbacks that ship worldwide</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap shelf-wrap" aria-label="All books">
+      <ul class="books">
+          <li class="book" id="a-long-time-coming">
+            <span class="book3d"><img src="/books/covers/a-long-time-coming.webp" alt="A Long Time Coming cover" width="640" height="1000" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">A hot, fast burn, meet bang story</p>
+              <h2>A Long Time Coming</h2>
+              <p class="label fmt">Ebook &amp; paperback</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+              <div class="print">
+                <p class="label">Paperback</p>
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Signed &middot; US only</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Amazon &middot; ships worldwide</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="a-lifetime-to-go">
+            <span class="book3d"><img src="/books/covers/a-lifetime-to-go.webp" alt="A Lifetime to Go cover" width="640" height="1000" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">The sequel to <cite>A Long Time Coming</cite></p>
+              <h2>A Lifetime to Go</h2>
+              <p class="label fmt">Ebook</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="catch">
+            <span class="book3d"><img src="/books/covers/catch.webp" alt="Catch cover" width="640" height="1000" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">An unexpectedly spicy MM baseball novella</p>
+              <h2>Catch</h2>
+              <p class="label fmt">Ebook &amp; paperback</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+              <div class="print">
+                <p class="label">Paperback</p>
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Signed &middot; US only</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Amazon &middot; ships worldwide</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="show-me">
+            <span class="book3d"><img src="/books/covers/show-me.webp" alt="Show Me cover" width="640" height="1000" loading="lazy" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">An unexpectedly spicy Valentine&rsquo;s Day novella</p>
+              <h2>Show Me</h2>
+              <p class="label fmt">Ebook</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="chloes-first-day">
+            <span class="book3d"><img src="/books/covers/chloes-first-day.webp" alt="Chloe's First Day cover" width="640" height="1000" loading="lazy" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">A RH why choose unexpectedly spicy novella</p>
+              <h2>Chloe&rsquo;s First Day</h2>
+              <p class="label fmt">Ebook</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="third-times-the-charm">
+            <span class="book3d"><img src="/books/covers/third-times-the-charm.webp" alt="Third Times the Charm cover" width="640" height="1000" loading="lazy" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">A blue collar rich girl unexpectedly spicy novella</p>
+              <h2>Third Times the Charm</h2>
+              <p class="label fmt">Ebook</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="after-all">
+            <span class="book3d"><img src="/books/covers/after-all.webp" alt="After All cover" width="640" height="1000" loading="lazy" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">A hot, fast burn, meet bang story</p>
+              <h2>After All</h2>
+              <p class="label fmt">Ebook</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="the-favor-exchange">
+            <span class="book3d"><img src="/books/covers/the-favor-exchange.webp" alt="The Favor Exchange cover" width="640" height="1000" loading="lazy" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">A very spicy, somewhat revenge-y Christmas story</p>
+              <h2>The Favor Exchange</h2>
+              <p class="label fmt">Ebook</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="home-to-stay">
+            <span class="book3d"><img src="/books/covers/home-to-stay.webp" alt="Home to Stay cover" width="640" height="1000" loading="lazy" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">An unplanned FFM adventure</p>
+              <h2>Home to Stay</h2>
+              <p class="label fmt">Ebook</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+            </div>
+          </li>
+          <li class="book" id="while-hes-away">
+            <span class="book3d"><img src="/books/covers/while-hes-away.webp" alt="While He's Away cover" width="640" height="1000" loading="lazy" decoding="async" /></span>
+            <div class="info">
+              <p class="tag label">An unexpected FF experience</p>
+              <h2>While He&rsquo;s Away</h2>
+              <p class="label fmt">Ebook</p>
+              <div class="buy">
+                <a class="btn btn-red btn-sm" href="https://payhip.com/PenPaigeBooks" target="_blank" rel="noopener">Ebook &middot; direct</a>
+                <a class="btn btn-line btn-sm" href="https://www.amazon.com/author/penelopepaige" target="_blank" rel="noopener">Ebook &middot; Amazon</a>
+              </div>
+            </div>
+          </li>
+      </ul>
+    </section>
+
+    <section class="also" aria-labelledby="also-title">
+      <div class="wrap">
+        <span class="book3d"><img src="/roped-in-ruin/covers/buckle-up-buttercup.jpg" alt="Buckle Up, Buttercup cover" width="938" height="1500" loading="lazy" decoding="async" /></span>
+        <div class="stack">
+          <p class="script">coming april 23, 2027</p>
+          <h2 class="headline" id="also-title">buckle up, buttercup</h2>
+          <p class="label red">Roped In Ruin · Book Four</p>
+          <p>My book in the four-author Roped In Ruin shared world: cowboys, con men, and debts that don't stay buried.</p>
+          <div class="ctas">
+            <a class="btn btn-red btn-sm" href="https://a.co/d/0gMCRXif" target="_blank" rel="noopener">Pre-order on Amazon</a>
+            <a class="btn btn-line btn-sm" href="/roped-in-ruin/">The series</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <nav class="foot-nav" aria-label="Footer">
+      <ul class="label">
+        <li><a href="/">Home</a></li>
+        <li><a href="/books/">Books</a></li>
+        <li><a href="/roped-in-ruin/">Roped In Ruin</a></li>
+        <li><a href="/#newsletter">Newsletter</a></li>
+        <li><a href="/#follow">Follow</a></li>
+      </ul>
+    </nav>
+    <div class="wrap foot-main">
+      <img class="logo" src="/img/wordmark.webp" alt="" width="1200" height="218" loading="lazy" />
+      <p class="tag label">No limits. No labels. Just smut.</p>
+      <ul class="soc" aria-label="Penelope Paige on social media">
+        <li><a href="https://instagram.com/penpaigebooks" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig" /></svg></a></li>
+        <li><a href="https://www.facebook.com/penelopepaigebooks" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb" /></svg></a></li>
+        <li><a href="https://x.com/penpaigebooks" target="_blank" rel="noopener" aria-label="X"><svg aria-hidden="true"><use href="#i-x" /></svg></a></li>
+      </ul>
+      <p class="quote">Writing the women I needed when I was younger. Better late than never.</p>
+    </div>
+    <p class="foot-base label">© 2026 Penelope Paige · For readers 18+</p>
+  </footer>
+
+</body>
+</html>
