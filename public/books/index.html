@@ -66,6 +66,9 @@
     .info .tag { color: var(--red); font-size: .66rem; line-height: 1.6; max-width: 32ch; }
     .info .num { color: var(--wine); font-size: .66rem; margin-bottom: .35rem; }
     .info h3 { margin-top: .4rem; font-weight: 800; font-size: clamp(1.5rem, 2.6vw, 1.9rem); line-height: 1.05; letter-spacing: -.025em; color: var(--wine); text-wrap: balance; }
+    .tropes { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; margin-top: .7rem; }
+    .tropes li { border: 1px solid var(--line); color: var(--red); font-size: .6rem; letter-spacing: .16em; padding: .38rem .7rem .3rem; line-height: 1.3; }
+    .also .tropes { justify-content: flex-start; }
     .info .fmt { margin-top: .5rem; color: var(--ink-2); font-size: .64rem; }
     .buy, .print { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; width: 100%; max-width: 330px; margin-top: 1rem; }
     .buy { margin-top: 1rem; }
@@ -90,7 +93,7 @@
       .also .wrap { grid-template-columns: 1fr; text-align: center; }
       .also .book3d { width: min(52%, 200px); margin-inline: auto; }
       .also p:not([class]) { margin-inline: auto; }
-      .also .ctas { justify-content: center; }
+      .also .ctas, .also .tropes { justify-content: center; }
     }
   </style>
 </head>
@@ -156,6 +159,7 @@
             <div class="info">
               <p class="label num">Book 1</p><p class="tag label">A hot, fast burn, meet bang story</p>
               <h3>A Long Time Coming</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>Polyamory</li><li>Queer</li></ul>
               <p class="label fmt">Ebook &amp; paperback</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/a70tN" data-theme="none" data-product="a70tN">Ebook &middot; direct</a>
@@ -173,6 +177,7 @@
             <div class="info">
               <p class="label num">Book 2</p><p class="tag label">The sequel to <cite>A Long Time Coming</cite></p>
               <h3>A Lifetime to Go</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>Polyamory</li><li>Queer</li></ul>
               <p class="label fmt">Ebook</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/FALPd" data-theme="none" data-product="FALPd">Ebook &middot; direct</a>
@@ -193,6 +198,7 @@
             <div class="info">
               <p class="label num">Book 1</p><p class="tag label">An unexpected FF experience</p>
               <h3>While He&rsquo;s Away</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>FF</li><li>Open marriage</li></ul>
               <p class="label fmt">Ebook</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/9M8pw" data-theme="none" data-product="9M8pw">Ebook &middot; direct</a>
@@ -205,6 +211,7 @@
             <div class="info">
               <p class="label num">Book 2</p><p class="tag label">An unplanned FFM adventure</p>
               <h3>Home to Stay</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>Pregnancy</li><li>FFM</li></ul>
               <p class="label fmt">Ebook</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/W6sTD" data-theme="none" data-product="W6sTD">Ebook &middot; direct</a>
@@ -226,6 +233,7 @@
             <div class="info">
               <p class="label num">Book 1</p><p class="tag label">A blue collar rich girl unexpectedly spicy novella</p>
               <h3>Third Times the Charm</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>Mistaken identity</li><li>Meetbang</li></ul>
               <p class="label fmt">Ebook</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/ndrYI" data-theme="none" data-product="ndrYI">Ebook &middot; direct</a>
@@ -238,6 +246,7 @@
             <div class="info">
               <p class="label num">Book 2</p><p class="tag label">An unexpectedly spicy Valentine&rsquo;s Day novella</p>
               <h3>Show Me</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>Kink</li><li>Strangers to lovers</li></ul>
               <p class="label fmt">Ebook</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/oy23a" data-theme="none" data-product="oy23a">Ebook &middot; direct</a>
@@ -258,6 +267,7 @@
             <div class="info">
               <p class="tag label">An unexpectedly spicy MM baseball novella</p>
               <h3>Catch</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>MM</li><li>Sports romance</li></ul>
               <p class="label fmt">Ebook &amp; paperback</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/g4NpR" data-theme="none" data-product="g4NpR">Ebook &middot; direct</a>
@@ -275,6 +285,7 @@
             <div class="info">
               <p class="tag label">A RH why choose unexpectedly spicy novella</p>
               <h3>Chloe&rsquo;s First Day</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>Why choose</li><li>Workplace</li></ul>
               <p class="label fmt">Ebook</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/60wAe" data-theme="none" data-product="60wAe">Ebook &middot; direct</a>
@@ -287,6 +298,7 @@
             <div class="info">
               <p class="tag label">A hot, fast burn, meet bang story</p>
               <h3>After All</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>Neurodivergent rep</li><li>Strangers to lovers</li></ul>
               <p class="label fmt">Ebook</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/lfcIF" data-theme="none" data-product="lfcIF">Ebook &middot; direct</a>
@@ -299,6 +311,7 @@
             <div class="info">
               <p class="tag label">A very spicy, somewhat revenge-y Christmas story</p>
               <h3>The Favor Exchange</h3>
+              <ul class="tropes label" aria-label="Tropes"><li>Revenge</li><li>Holiday</li></ul>
               <p class="label fmt">Ebook</p>
               <div class="buy">
                 <a class="btn btn-red btn-sm payhip-buy-button" href="https://payhip.com/b/IJR8Q" data-theme="none" data-product="IJR8Q">Ebook &middot; direct</a>
@@ -317,6 +330,7 @@
           <p class="script">coming april 23, 2027</p>
           <h2 class="headline" id="also-title">buckle up, buttercup</h2>
           <p class="label red">Roped In Ruin · Book Four</p>
+          <ul class="tropes label" aria-label="Tropes"><li>Mafia</li><li>Suspense</li></ul>
           <p>My book in the four-author Roped In Ruin shared world: cowboys, con men, and debts that don't stay buried.</p>
           <div class="ctas">
             <a class="btn btn-red btn-sm" href="https://a.co/d/0gMCRXif" target="_blank" rel="noopener">Pre-order on Amazon</a>
