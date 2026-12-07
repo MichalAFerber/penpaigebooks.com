@@ -66,8 +66,8 @@
     .info .tag { color: var(--red); font-size: .66rem; line-height: 1.6; max-width: 32ch; }
     .info .num { color: var(--wine); font-size: .66rem; margin-bottom: .35rem; }
     .info h3 { margin-top: .4rem; font-weight: 800; font-size: clamp(1.5rem, 2.6vw, 1.9rem); line-height: 1.05; letter-spacing: -.025em; color: var(--wine); text-wrap: balance; }
-    .tropes { display: flex; flex-wrap: wrap; justify-content: center; margin-top: .55rem; color: var(--red); font-size: .64rem; letter-spacing: .18em; line-height: 1.6; }
-    .tropes li + li::before { content: '|'; margin-inline: .7em; color: var(--blush-2); }
+    .tropes { display: flex; flex-wrap: wrap; justify-content: center; margin-top: .55rem; color: var(--red); font-size: .62rem; letter-spacing: .13em; line-height: 1.6; white-space: nowrap; }
+    .tropes li + li::before { content: '|'; margin-inline: .55em; color: var(--blush-2); }
     .also .tropes { justify-content: flex-start; }
     .info .fmt { margin-top: .5rem; color: var(--ink-2); font-size: .64rem; }
     .buy, .print { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; width: 100%; max-width: 330px; margin-top: 1rem; }
@@ -78,7 +78,7 @@
 
     /* Roped In Ruin feature at the foot of the shelf */
     .also { margin-top: clamp(4rem, 9vw, 6rem); background: var(--blush); }
-    .also .wrap { display: grid; grid-template-columns: 220px 1fr; gap: clamp(1.75rem, 5vw, 3.5rem); align-items: center; padding-block: clamp(2.5rem, 6vw, 3.5rem); }
+    .also .wrap { display: grid; grid-template-columns: 220px minmax(0, 520px); justify-content: center; gap: clamp(1.75rem, 5vw, 3.5rem); align-items: center; padding-block: clamp(2.5rem, 6vw, 3.5rem); }
     .also .book3d { transform: rotate(-3deg); }
     .also .headline { color: var(--wine); font-size: clamp(2.1rem, 5vw, 3rem); }
     .also .label.red { color: var(--red); margin-top: .7rem; }
@@ -138,7 +138,7 @@
           <p class="script">short, spicy &amp; completely unhinged</p>
           <h1 class="headline">the books</h1>
         </div>
-        <p>Buy the ebooks straight from me, or grab them wherever you already read.</p>
+        <p>Buy the ebooks straight from me,<br />or grab them wherever you already read.</p>
         <ul class="frame-row ways">
           <li><p class="label">Ebooks direct</p><p>Instant download, from my store</p></li>
           <li><p class="label">Signed paperbacks</p><p>Ships within the US</p></li>
@@ -225,7 +225,7 @@
         <div class="stack ghead">
           <p class="script">better together</p>
           <h2 class="headline" id="connected-h">Connected Standalones</h2>
-          <p class="note">Each one stands alone, but they share a world. Start with <cite>Third Times the Charm</cite>.</p>
+          <p class="note">Each one stands alone, but they share a world.<br />Start with <cite>Third Times the Charm</cite>.</p>
         </div>
         <ul class="books">
           <li class="book" id="third-times-the-charm">
@@ -360,7 +360,7 @@
         <li><a href="https://www.facebook.com/penelopepaigebooks" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb" /></svg></a></li>
         <li><a href="https://x.com/penpaigebooks" target="_blank" rel="noopener" aria-label="X"><svg aria-hidden="true"><use href="#i-x" /></svg></a></li>
       </ul>
-      <p class="quote">Writing the women I needed when I was younger. Better late than never.</p>
+      <p class="quote">Writing the women I needed when I was younger.<br />Better late than never.</p>
     </div>
     <p class="foot-base label">© 2026 Penelope Paige · For readers 18+</p>
   </footer>
