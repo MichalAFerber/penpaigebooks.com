@@ -9,128 +9,99 @@
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#9a9498" />
+  <meta name="theme-color" content="#FBF5EE" />
   <title>Page Not Found · Penelope Paige</title>
   <meta name="robots" content="noindex" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..700&family=Josefin+Sans:wght@400;600&family=Birthstone&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/site.css" />
   <script defer data-domain="penpaigebooks.com" src="https://plausible.thompsonblack.us/js/script.outbound-links.file-downloads.tagged-events.js"></script>
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg:         #120B1C;
-      --border:     #3A1A28;
-      --red:        #BF1D2F;
-      --blue:       #5EC0E9;
-      --cream:      #EDE0CC;
-      --muted:      #8A7A96;
-      --btn-bg:     #1C0E28;
-      --btn-hover:  #261239;
+    .lost {
+      position: relative; display: grid; place-items: center;
+      min-height: clamp(480px, 68vh, 660px);
+      padding: clamp(2.5rem, 7vw, 4.5rem) var(--gutter);
+      background: #E9E3E0 url("/img/sheets.jpg") center / cover no-repeat;
     }
-
-    body {
-      min-height: 100vh;
-      background: linear-gradient(180deg, #9a9498 0%, #bf1d2f 100%);
-      font-family: 'DM Sans', sans-serif;
-      color: var(--cream);
-      display: flex;
-      padding: clamp(1.5rem, 5vw, 3.5rem) clamp(1rem, 4vw, 2rem);
+    .lost::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(160deg, #F6D3CF 0%, #EDB9BF 55%, #E3A3B2 100%);
+      mix-blend-mode: multiply; opacity: .62;
     }
-
-    /* Bedsheet graphic as a floating, rounded card on the gradient backdrop */
-    .frame {
-      width: 100%;
-      max-width: 400px;
-      margin: auto;
-      background-color: #0a0a0a;
-      background-image: url("bg.png");
-      background-size: cover;
-      background-position: center top;
-      background-repeat: no-repeat;
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.4);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      padding: clamp(9rem, 40vw, 12rem) 1.5rem 3.5rem;
+    .panel {
+      position: relative; width: min(100%, 540px); text-align: center;
+      background: var(--paper);
+      padding: clamp(2.25rem, 6vw, 3.25rem) clamp(1.5rem, 5vw, 3rem);
+      outline: 1.5px solid var(--red); outline-offset: -12px;
+      box-shadow: 0 30px 60px -30px rgba(94, 21, 41, .45);
     }
-
-    .code {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(3.5rem, 14vw, 5.5rem);
-      line-height: 1;
-      color: var(--red);
-    }
-
-    .tagline {
-      font-size: clamp(0.65rem, 2.2vw, 0.78rem);
-      font-weight: 500;
-      letter-spacing: 0.26em;
-      text-transform: uppercase;
-      color: var(--blue);
-      margin-top: 1.1rem;
-    }
-
-    .blurb {
-      font-family: 'Playfair Display', serif;
-      font-style: italic;
-      font-size: 0.95rem;
-      color: #2b2530;
-      max-width: 320px;
-      line-height: 1.7;
-      margin-top: 1.6rem;
-    }
-
-    .home {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-      margin-top: 2.25rem;
-      background: var(--btn-bg);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 0.9rem 1.5rem;
-      text-decoration: none;
-      color: var(--cream);
-      font-size: 0.95rem;
-      transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
-    }
-
-    .home:hover {
-      background: var(--btn-hover);
-      border-color: var(--red);
-      transform: translateY(-1px);
-    }
-
-    .home-arrow { color: var(--blue); font-size: 0.85rem; }
-
-    @media (prefers-reduced-motion: reduce) {
-      .home { transition: none; }
-    }
+    .code { font-weight: 900; font-size: clamp(5rem, 22vw, 8rem); line-height: .9; letter-spacing: -.05em; color: var(--red); }
+    .panel .script { margin-top: .4rem; }
+    .panel p:not([class]) { margin: 1rem auto 0; max-width: 30ch; color: var(--ink-2); }
+    .panel .btn { margin-top: 1.6rem; }
   </style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2M12 0C8.7 0 8.3 0 7.1.1 5.8.1 4.9.3 4.1.6c-.8.3-1.5.7-2.1 1.4C1.3 2.6.9 3.3.6 4.1.3 4.9.1 5.8.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.1 1.3.3 2.2.6 2.9.3.8.7 1.5 1.4 2.1.7.7 1.3 1.1 2.1 1.4.8.3 1.6.5 2.9.6 1.2 0 1.6.1 4.9.1s3.7 0 4.9-.1c1.3-.1 2.2-.3 2.9-.6.8-.3 1.5-.7 2.1-1.4.7-.7 1.1-1.3 1.4-2.1.3-.8.5-1.6.6-2.9 0-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.1-1.3-.3-2.2-.6-2.9-.3-.8-.7-1.5-1.4-2.1C21.4 1.3 20.7.9 19.9.6 19.1.3 18.2.1 16.9.1 15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.41l-5.8-7.58-6.64 7.58H.47l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41z"/></symbol>
+  </svg>
 
-  <div class="frame">
+  <header class="mast">
+    <div class="wrap mast-row">
+      <a class="btn btn-red btn-sm" href="/#newsletter">Join the newsletter</a>
+      <a class="logo" href="/"><img src="/img/wordmark.webp" alt="Penelope Paige — home" width="1200" height="218" /></a>
+      <ul class="soc" aria-label="Penelope Paige on social media">
+        <li><a href="https://instagram.com/penpaigebooks" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig" /></svg></a></li>
+        <li><a href="https://www.facebook.com/penelopepaigebooks" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb" /></svg></a></li>
+        <li><a href="https://x.com/penpaigebooks" target="_blank" rel="noopener" aria-label="X"><svg aria-hidden="true"><use href="#i-x" /></svg></a></li>
+      </ul>
+    </div>
+  </header>
 
-  <p class="code">404</p>
-  <p class="tagline">Page not found</p>
+  <nav class="navband" aria-label="Site">
+    <ul class="label">
+      <li><a href="/">Home</a></li>
+      <li><a href="/books/">Books</a></li>
+      <li><a href="/roped-in-ruin/">Roped In Ruin</a></li>
+      <li><a href="/#newsletter">Newsletter</a></li>
+      <li><a href="/#follow">Follow</a></li>
+    </ul>
+  </nav>
 
-  <p class="blurb">
-    Even the best plots lose a page or two.<br />
-    This one isn't where you left it.
-  </p>
+  <main class="lost">
+    <div class="panel">
+      <p class="code" aria-hidden="true">404</p>
+      <h1 class="script">well, this is awkward</h1>
+      <p>Even the best plots lose a page or two. This one isn't where you left it.</p>
+      <a href="/" class="btn btn-red">Back to the good stuff</a>
+    </div>
+  </main>
 
-  <a href="/" class="home">
-    <span>Back to the good stuff</span>
-    <span class="home-arrow">→</span>
-  </a>
-
-  </div>
+  <footer class="foot">
+    <nav class="foot-nav" aria-label="Footer">
+      <ul class="label">
+        <li><a href="/">Home</a></li>
+        <li><a href="/books/">Books</a></li>
+        <li><a href="/roped-in-ruin/">Roped In Ruin</a></li>
+        <li><a href="/#newsletter">Newsletter</a></li>
+        <li><a href="/#follow">Follow</a></li>
+      </ul>
+    </nav>
+    <div class="wrap foot-main">
+      <img class="logo" src="/img/wordmark.webp" alt="" width="1200" height="218" loading="lazy" />
+      <p class="tag label">No limits. No labels. Just smut.</p>
+      <ul class="soc" aria-label="Penelope Paige on social media">
+        <li><a href="https://instagram.com/penpaigebooks" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-ig" /></svg></a></li>
+        <li><a href="https://www.facebook.com/penelopepaigebooks" target="_blank" rel="noopener" aria-label="Facebook"><svg aria-hidden="true"><use href="#i-fb" /></svg></a></li>
+        <li><a href="https://x.com/penpaigebooks" target="_blank" rel="noopener" aria-label="X"><svg aria-hidden="true"><use href="#i-x" /></svg></a></li>
+      </ul>
+      <p class="quote">Writing the women I needed when I was younger.<br />Better late than never.</p>
+    </div>
+    <p class="foot-base label">© 2026 Penelope Paige · For readers 18+</p>
+  </footer>
 
 <script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)};plausible("404",{props:{path:document.location.pathname}})</script>
 </body>
